@@ -27,6 +27,19 @@ _1 Grand Canal Street Lower, Grand Canal Dock, Dublin, D02 H210_
 
 We use Stripe for billing. Stripe stores customer information, names, emails and details of fees on any payments processed by Stripe, as well as individual order details such as references and ticket types.
 
+## Used only when a customer opts in
+
+### TensorX
+
+https://tensorx.ai
+_TensorX Ltd, Unit 25, Classon House, Dundrum Business Park, Dublin 14_
+
+AI model inference, on servers in the EU (Dublin and Helsinki). TensorX keeps nothing it is sent: what goes to the model and what comes back is held only while the request runs, and is never stored, logged or used to train a model.
+
+Tito sends the personal data you keep in Tito to an AI provider only when you opt in. Today that is one setting on a ticket request form. When it is on, and Tito's own spam check can't tell whether a person or a bot sent a request, Tito sends that request's name, its typed answers and the domain of its email address (never the whole address) to TensorX to ask. The setting is off unless you switch it on.
+
+Tito also uses TensorX for its own messages, where Tito is the controller: to check enquiries sent through the forms on tito.io for spam, and to title feedback sent from inside Tito. Only what the sender typed is sent, and the email's domain rather than the whole address.
+
 ## Other Services below may store some personal information
 
 ### PayPal
